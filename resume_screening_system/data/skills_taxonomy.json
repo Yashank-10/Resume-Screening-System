@@ -1,0 +1,15 @@
+{
+    "programming_languages": {
+        "Python": ["python", "py" ,"python3"],
+        "Java": ["java", "j2ee"],
+        "JavaScript": ["javascript", "js", "nodejs"]
+    },
+    "databases": {
+        "PostgreSQL": ["postgresql", "postgres", "psql"],
+        "MySQL": ["mysql", "mariadb"]
+    },
+    "frameworks": {
+        "Django": ["django"],
+        "React": ["react", "reactjs"]
+    }
+}

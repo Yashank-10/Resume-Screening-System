@@ -1,0 +1,14 @@
+.venv/
+venv/
+resume_screening_system/venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+resume_screening_system/output/*.csv
+resume_screening_system/input/*.txt

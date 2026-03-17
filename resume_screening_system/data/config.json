@@ -1,0 +1,24 @@
+{
+    "app": {
+        "title": "Resume Screening System",
+        "description": "..."
+    },
+    "scoring": {
+        "weights": {
+            "required_skills": 0.50,
+            "preferred_skills": 0.25,
+            "experience": 0.15,
+            "keywords": 0.10
+        }
+    },
+    "file_processing": {
+        "supported_formats": ["pdf", "docx", "txt"],
+        "max_file_size_mb": 5,
+        "encoding": "utf-8"
+    },
+    "extraction": {
+        "experience_years_keywords": ["year", "years", "yrs", "yr", "experience", "exp", "senior", "junior", "lead", "manager", "principal"],
+        "min_skill_match_length": 3,
+        "use_regex_matching": true
+    }
+}
